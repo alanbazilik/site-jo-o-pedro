@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[João Pedro] | Designer & Editor de Vídeos</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <h1>[João Pedro]</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="home">
+    <div class="container home-container">
+      <h2 class="fade-in">Olá, eu sou [João Pedro]</h2>
+      <p class="slide-left">Designer Gráfico e Editor de Vídeos. Transformo ideias em projetos visuais profissionais e impactantes.</p>
+      <a href="https://wa.me/5517996705274?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20fazer%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo%20ou%20montar%20uma%20logo%20com%20voc%C3%AA." 
+         target="_blank" class="btn zoom-in">Falar pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="about">
+    <div class="container">
+      <h2 class="fade-in">Sobre Mim</h2>
+      <p class="slide-right">Sou especializado em criação de logos, identidade visual, design gráfico e edição de vídeos.  
+      Trabalho com softwares profissionais como Photoshop, Illustrator, Premiere e After Effects, garantindo qualidade e criatividade em cada projeto.</p>
+    </div>
+  </section>
+
+  <!-- PORTFÓLIO -->
+  <section id="portfolio">
+    <div class="container">
+      <h2 class="fade-in">Portfólio</h2>
+      <div class="portfolio-items">
+        <div class="item reveal"><img src="exemplo1.jpg" alt="Trabalho 1"></div>
+        <div class="item reveal"><img src="exemplo2.jpg" alt="Trabalho 2"></div>
+        <div class="item reveal"><img src="exemplo3.jpg" alt="Trabalho 3"></div>
+        <div class="item reveal"><img src="exemplo4.jpg" alt="Trabalho 4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="services">
+    <div class="container">
+      <h2 class="fade-in">Serviços</h2>
+      <div class="services-items">
+        <div class="service slide-left">
+          <h3>Design Gráfico</h3>
+          <p>Criação de artes digitais, banners e materiais visuais profissionais.</p>
+        </div>
+        <div class="service reveal">
+          <h3>Identidade Visual</h3>
+          <p>Logos, paletas de cores e branding completo para empresas e projetos.</p>
+        </div>
+        <div class="service slide-right">
+          <h3>Edição de Vídeos</h3>
+          <p>Vídeos corporativos, promocionais, YouTube e redes sociais com qualidade profissional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="fade-in">Contato</h2>
+      <p class="slide-left">Entre em contato diretamente pelo WhatsApp ou envie uma mensagem abaixo:</p>
+      <a href="https://wa.me/5517996705274?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20fazer%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo%20ou%20montar%20uma%20logo%20com%20voc%C3%AA." 
+         target="_blank" class="btn zoom-in">📱 17 99670-5274</a>
+
+      <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea placeholder="Mensagem" required></textarea>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p class="fade-in">&copy; 2025 [João Pedro] - Designer Gráfico & Editor de Vídeos</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const elements = document.querySelectorAll(
+        ".reveal, .slide-left, .slide-right, .zoom-in, .fade-in"
+      );
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      }, { threshold: 0.1 });
+
+      elements.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
